@@ -1,0 +1,43 @@
+   
+   
+   
+
+   
+   body{
+
+font-family: Arial, sans-serif;
+background-color: rgb(0, 0, 0);
+margin: 0;
+padding: 0;
+text-align: center;}
+h1{
+    color: rgb(73, 177, 21);}
+form{
+  background-image: url(weeed.webp);
+  border: 0cap;
+    max-width: 200px;
+    margin: 0 auto;
+    padding: 10%;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(0,0,0,2);
+}
+label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    
+}
+input [type="texte"],input[type="email"], textarea{
+width: 60%;
+padding: 10px;
+margin-bottom: 10px;
+border: 5px solid #7e1313;
+border-radius: 10px;
+cursor: pointer;
+}
+body
+h1{color: #ffffff;}
+p{color: #fafffa; margin: 0%;}
+a{color: #e50000;}
+
+
